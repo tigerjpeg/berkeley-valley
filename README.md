@@ -1,5 +1,7 @@
 # Berkeley Valley
 
+**[Play Live in Your Browser → https://tigerjpeg.github.io/berkeley-valley/](https://tigerjpeg.github.io/berkeley-valley/)**
+
 > A cozy, Stardew Valley-inspired 16-bit pixel-art browser game set across **all of UC Berkeley campus** and **highlighted Downtown, Southside, Northside & Gourmet Ghetto Berkeley** — complete with 73 photo-accurate pixel landmarks, 51 characters, a Haas × Engineering 3D-printer founder storyline, walkable 3-tier Studio HQ, sandbox mobility toys, arcade minigames, and online multiplayer Tag & Capture the Flag.
 
 *Unofficial open-source community project (MIT licensed). Not affiliated with UC Berkeley.*
